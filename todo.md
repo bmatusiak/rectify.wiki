@@ -38,3 +38,4 @@ function buildPlugin(pluginName, consumes, plugins) {
 above code will pair with more changes, and need to be built in
 * if consuming app , need to make sure the old app is passed to plugin and not a new app object
 * need to include rectify in build like app object
+* new buildPlugin function needs to .... i forgot
