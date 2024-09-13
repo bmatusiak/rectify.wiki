@@ -24,4 +24,17 @@ function buildPlugin(pluginName, consumes, plugins) {
     }
     return plugin;
 }
+
+(function() {
+  plugin.consumes = [];
+  plugin.provides = ["rectify"];
+  async function plugin(_i, register) {
+    await register(null, { rectify });
+  }
+  plugins.push(plugin);
+})();
+
 ```
+above code will pair with more changes, and need to be built in
+* if consuming app , need to make sure the old app is passed to plugin and not a new app object
+* need to include rectify in build like app object
